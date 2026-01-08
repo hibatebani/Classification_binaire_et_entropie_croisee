@@ -46,16 +46,16 @@ x_min = 0.0
 x_max = 1.0
 x_step = 0.01
 
-# Intervalle de variation de beta_1 (Question 4)
-beta_1_min = -10.0
-beta_1_max = 10.0
-beta_1_points = 400
+# Intervalle de variation de beta_1 
+beta_1_min = -30.0
+beta_1_max = 30.0
+beta_1_points = 600
 
-# Petite constante pour éviter les problèmes numériques (log(0))
+
 epsilon = 1e-8
 
 # ======================================================
-# 4. Paramètres de visualisation (optionnels mais propres)
+# 4. Paramètres de visualisation 
 # ======================================================
 
 figure_size = (8, 6)
